@@ -11,7 +11,7 @@
  	When the CLI tool finishes you can check to see if it's installed by typing ng -v. If the tool responds with a version then you're set.
 
 3) Generate a angular app
-	**ng new <<project-name>> -routing**
+	**ng new </<project-name/>> -routing**
 
 4) setup a proxy
 	To get our new Angular app to talk to Spring Boot correct we need to set up a proxy. The proxy will forward requests from our server running on port 4200 to the Spring Boot server running on port 8080. Proxies are great at overcoming the CORS issues where browsers block JavaScript calls to domains that they weren't served up from. 
